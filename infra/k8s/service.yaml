@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: unmatched-aarav-e01556bff0-srv
+spec:
+  selector:
+    app: unmatched-aarav-e01556bff0
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
